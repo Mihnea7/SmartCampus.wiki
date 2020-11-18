@@ -32,7 +32,7 @@ Recent advances in IoT technology, such as wireless communication, have led seve
 (more information will be available soon)
 
 ### Wireframes
-![Library wireframe](https://wireframe.cc/XJkh2S)
+![Library wireframe](img/wireframe-lib.png)
 
 ### Not doing
 
