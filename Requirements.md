@@ -25,12 +25,14 @@ Recent advances in IoT technology, such as wireless communication, have led seve
 ### Assumptions
 
 * All sensors/ IoT nodes run on Raspberry Pi devices.
+* All required computation is resolved on the Raspberry Pi - only the end result is sent
+* The sensor network is already set and does not need implementation - for this reason the dashboard will use mock data
 
 ### User stories
 (more information will be available soon)
 
 ### Wireframes
-(wireframes will be available soon)
+![Library wireframe](https://wireframe.cc/XJkh2S)
 
 ### Not doing
 
