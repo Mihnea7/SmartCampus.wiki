@@ -31,6 +31,16 @@ Recent advances in IoT technology, such as wireless communication, have led seve
 ### User stories
 (more information will be available soon)
 
+| # | Description | Priority | Notes |
+| --- | --- | --- | --- |
+| 1 | Boyd Orr Building | MUST HAVE | <ul><li>L2: Lecture halls 221 and 222 : temperature, humidity, number of present people, time of measurement</li><li>L7: CS Labs: BO715, BO720, BO706 : temperature, humidity, available seats, time of measurement</li><li>L10: CS Lab: BO1028: temperature, humidity, available seats, time of measurement</ul> |
+| 2 | Library | MUST HAVE | <ul><li> All levels: temperature, humidity, available seats, time of measurement</l1><li> L4 Jura and Islay labs: temperature, humidity, available seats, time of measurement</li></ul> |
+| 3 | Parking Spaces | MUST HAVE | <ul><li>various locations: available spaces, time of measurement</li></ul>
+| 4 | QMU (CS) | MUST HAVE | <ul><li> QMU CS Study Zone: temperature, humidity, available seats, time of measurement</li></ul> |
+| 5 | Societies | SHOULD HAVE | <ul><li> various societies: event name, event time, venue</li></ul> |
+| 6 | QMU | COULD HAVE | <ul><li> Bistro, Quodos, Jim's Bar: temperature, humidity, number of present people, time of measurement </li></ul> |
+| 7 | GUU | COULD HAVE | <ul><li> Kitchen, Beer Bar, Hive, Billiards Hall: temperature, humidity, number of present people, time of measurement </li></ul> |
+
 ### Wireframes
 ![Library wireframe](https://github.com/Mihnea7/SmartCampus/blob/main/img/wireframe-lib.png)
 
